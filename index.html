@@ -6,13 +6,24 @@
 <meta charset="UTF-8">
 
 <meta name="viewport"
-content="width=device-width, initial-scale=1.0">
+content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
 <meta name="theme-color"
-content="#075c32">
+content="#27323a">
 
 <meta name="description"
 content="Ostrom Climate - Alternate Wetting and Drying Farmer Learning Resource">
+
+<link rel="preconnect" href="https://i.ytimg.com">
+
+<!-- HOME SCREEN ICON: ilagay ang mga PNG file sa parehong folder ng index.html -->
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AWD Learning">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 
 <title>
 Ostrom Climate | AWD Farmer Learning
@@ -28,16 +39,16 @@ Ostrom Climate | AWD Farmer Learning
 
 :root{
 
---green:#08783f;
---green-dark:#064c2c;
---green-deep:#02331d;
+--green:#333F48;
+--green-dark:#27323a;
+--green-deep:#1d252b;
 
---green-light:#e9f7ef;
---green-soft:#f4faf6;
+--green-light:#e8f4fb;
+--green-soft:#f5f9fc;
 
---lime:#76b82a;
+--lime:#62B5E5;
 
---blue:#2588c7;
+--blue:#62B5E5;
 
 --yellow:#f5c84b;
 
@@ -47,15 +58,15 @@ Ostrom Climate | AWD Farmer Learning
 --correct:#20a15a;
 --correct-light:#e8f7ed;
 
---text:#17231d;
---muted:#68766e;
+--text:#1f2a32;
+--muted:#5f6b75;
 
 --white:#ffffff;
 
---border:#dceae1;
+--border:#d3e1ea;
 
 --shadow:
-0 15px 45px rgba(2,51,29,.09);
+0 15px 45px rgba(29,37,43,.09);
 
 }
 
@@ -85,20 +96,20 @@ background:
 
 radial-gradient(
 circle at 0% 0%,
-rgba(118,184,42,.13),
+rgba(98,181,229,.13),
 transparent 25%
 ),
 
 radial-gradient(
 circle at 100% 15%,
-rgba(37,136,199,.08),
+rgba(98,181,229,.08),
 transparent 25%
 ),
 
 linear-gradient(
 180deg,
 #ffffff 0%,
-#edf7f0 100%
+#eaf4fa 100%
 );
 
 line-height:1.6;
@@ -136,7 +147,7 @@ blur(18px);
 
 border-bottom:
 1px solid
-rgba(8,120,63,.10);
+rgba(51,63,72,.10);
 
 }
 
@@ -180,9 +191,9 @@ font-weight:950;
 
 width:42px;
 
-height:42px;
+height:62px;
 
-border-radius:13px;
+border-radius:0px;
 
 display:flex;
 
@@ -203,7 +214,7 @@ var(--lime)
 
 box-shadow:
 0 7px 20px
-rgba(8,120,63,.20);
+rgba(51,63,72,.20);
 
 }
 
@@ -226,7 +237,7 @@ padding:
 
 border-radius:10px;
 
-color:#405047;
+color:#3d4a54;
 
 text-decoration:none;
 
@@ -411,7 +422,7 @@ color:white;
 
 box-shadow:
 0 9px 24px
-rgba(8,120,63,.20);
+rgba(51,63,72,.20);
 
 }
 
@@ -463,7 +474,7 @@ border-radius:27px;
 
 box-shadow:
 0 25px 65px
-rgba(2,51,29,.19);
+rgba(29,37,43,.19);
 
 }
 
@@ -539,7 +550,7 @@ border-radius:18px;
 
 box-shadow:
 0 7px 22px
-rgba(2,51,29,.05);
+rgba(29,37,43,.05);
 
 }
 
@@ -688,7 +699,7 @@ border-radius:21px;
 
 box-shadow:
 0 8px 25px
-rgba(2,51,29,.055);
+rgba(29,37,43,.055);
 
 transition:.3s;
 
@@ -840,13 +851,13 @@ border-radius:28px;
 background:
 linear-gradient(
 135deg,
-#e8f6ec,
-#f9fcfa
+#e8f4fb,
+#f5f9fc
 );
 
 border:
 1px solid
-#d7eade;
+#d3e6f3;
 
 }
 
@@ -1035,7 +1046,7 @@ border:0;
 border-radius:50%;
 
 background:
-rgba(8,120,63,.97);
+rgba(51,63,72,.97);
 
 color:white;
 
@@ -1202,7 +1213,7 @@ border-radius:17px;
 
 box-shadow:
 0 7px 22px
-rgba(2,51,29,.055);
+rgba(29,37,43,.055);
 
 }
 
@@ -1273,7 +1284,7 @@ padding-top:13px;
 
 border-top:
 1px solid
-#edf2ee;
+#eceff2;
 
 color:
 var(--muted);
@@ -1306,13 +1317,13 @@ border-radius:29px;
 background:
 linear-gradient(
 135deg,
-#e8f6ec,
-#f8fcfa
+#e8f4fb,
+#f5f9fc
 );
 
 border:
 1px solid
-#d7eade;
+#d3e6f3;
 
 }
 
@@ -1357,7 +1368,7 @@ gap:9px;
 
 margin-bottom:10px;
 
-color:#405047;
+color:#3d4a54;
 
 font-size:14px;
 
@@ -1480,7 +1491,7 @@ color:white;
 
 box-shadow:
 0 14px 35px
-rgba(4,76,41,.20);
+rgba(38,47,54,.20);
 
 }
 
@@ -1637,7 +1648,7 @@ padding:
 margin-bottom:6px;
 
 background:
-#f9fcfa;
+#f5f9fc;
 
 border:
 1px solid
@@ -1662,7 +1673,7 @@ background:
 var(--green-light);
 
 border-color:
-#bcdcc7;
+#c8d9e6;
 
 }
 
@@ -1690,7 +1701,7 @@ border:
 var(--correct) !important;
 
 color:
-#075c32;
+#27323a;
 
 font-weight:800;
 
@@ -1789,11 +1800,11 @@ background:
 var(--correct-light);
 
 color:
-#08783f;
+#333F48;
 
 border:
 1px solid
-#b9dfc7;
+#c8d9e6;
 
 }
 
@@ -1853,7 +1864,7 @@ cursor:pointer;
 
 box-shadow:
 0 8px 20px
-rgba(8,120,63,.18);
+rgba(51,63,72,.18);
 
 transition:.2s;
 
@@ -1973,7 +1984,7 @@ left:23px;
 width:2px;
 
 background:
-#cfe2d5;
+#c8d9e6;
 
 }
 
@@ -2088,7 +2099,7 @@ var(--green)
 
 box-shadow:
 0 20px 55px
-rgba(4,76,41,.20);
+rgba(38,47,54,.20);
 
 }
 
@@ -2547,6 +2558,172 @@ section[id]{scroll-margin-top:70px}
 .option{flex-wrap:wrap}
 .option.correct-option::after,.option.wrong-answer::after{font-size:11px;margin-left:29px}
 }
+:root{--sky:#62B5E5;--slate:#333F48;--orange-btn:#FA4616}
+
+/* ===== OSTROM BRAND COLOURS ===== */
+:root{--brand-slate:#333F48;--brand-sky:#62B5E5;--brand-grey:#C8C9C7;--brand-orange:#FA4616}
+.btn-primary{background:var(--brand-orange)!important;color:#fff!important;border-color:var(--brand-orange)!important}
+.btn-primary:hover{background:#D93A0F!important;border-color:#D93A0F!important}
+.logo-mark{background:#fff!important;border:2px solid var(--brand-sky);overflow:hidden;padding:2px}
+.logo-mark img{width:100%;height:100%;object-fit:contain;display:block}
+.logo.has-logo .logo-mark{width:auto;min-width:42px;max-width:120px}
+.footer-logo img{height:40px;width:auto;vertical-align:middle;margin-right:8px;background:#fff;border-radius:8px;padding:3px}
+
+/* ===== CERTIFICATE ===== */
+.cert-box{margin-top:22px;padding:18px;border-radius:18px;background:#fff;border:2px solid var(--brand-sky);text-align:center;color:#27323a}
+.cert-box h3{font-size:19px;margin-bottom:6px;color:#27323a}
+.cert-box p{font-size:15px;margin-bottom:12px;color:#5f6b75}
+.cert-box input{width:100%;max-width:420px;min-height:48px;padding:10px 14px;border:2px solid #C8C9C7;border-radius:12px;font-size:17px;text-align:center;font-family:inherit;color:#1f2a32}
+.cert-box input:focus{outline:none;border-color:var(--brand-sky)}
+.cert-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:12px}
+.cert-actions button{min-height:48px;padding:10px 22px;border:0;border-radius:12px;font-size:16px;font-weight:800;cursor:pointer;font-family:inherit;color:#fff;background:var(--brand-orange)}
+.cert-actions button.alt{background:#333F48}
+#certCanvas{display:none;width:100%;height:auto;margin-top:16px;border-radius:10px;box-shadow:0 8px 24px rgba(29,37,43,.2)}
+
+/* ===== VIDEOS: SUNOD-SUNOD NA LISTAHAN (MOBILE FIRST) ===== */
+#video{max-width:760px}
+.vstack{display:flex;flex-direction:column;gap:22px}
+.vcard{background:#fff;border:1px solid var(--border);border-radius:20px;overflow:hidden;box-shadow:0 8px 24px rgba(29,37,43,.07)}
+.vplayer{position:relative;width:100%;aspect-ratio:16/9;margin:0 auto;background:#0f1316;overflow:hidden}
+.vplayer.vertical{aspect-ratio:9/16;width:min(100%,calc(78vh*9/16));width:min(100%,calc(78svh*9/16))}
+.vplayer iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:#000;z-index:1}
+.vplayer:fullscreen{width:100%!important;height:100%;aspect-ratio:auto}
+.vplayer:-webkit-full-screen{width:100%!important;height:100%;aspect-ratio:auto}
+.vplayer.loading::before{content:"";position:absolute;top:50%;left:50%;width:30px;height:30px;margin:-15px 0 0 -15px;border:3px solid rgba(255,255,255,.25);border-top-color:var(--sky);border-radius:50%;animation:vspin .8s linear infinite;z-index:0}
+@keyframes vspin{to{transform:rotate(360deg)}}
+.vposter{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#fff;background:linear-gradient(160deg,#333F48,#1d252b)}
+.vposter img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:vcover .35s ease both;transition:transform .5s ease}
+.vposter::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,37,43,.10) 0%,rgba(29,37,43,0) 40%,rgba(29,37,43,.55) 100%);pointer-events:none}
+@keyframes vcover{from{opacity:0}to{opacity:1}}
+@media(hover:hover){.vposter:hover img{transform:scale(1.04)}.vposter:hover .vplay{transform:scale(1.08)}}
+.vposter:focus-visible{outline:3px solid var(--sky);outline-offset:-3px}
+.vplay{z-index:1;transition:transform .2s ease}
+.vlabel{position:absolute;z-index:1;left:12px;bottom:12px;padding:5px 11px;border-radius:100px;background:rgba(255,255,255,.94);color:#27323a;font-size:12px;font-weight:800;line-height:1.2;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.vplay{position:relative;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;padding-left:4px;font-size:22px;line-height:1;background:var(--orange-btn);box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.vposter:active .vplay{transform:scale(.94)}
+.vbody{padding:14px 16px 16px}
+.vtop{display:flex;align-items:center;gap:10px}
+.vnum{flex:0 0 auto;min-width:28px;height:28px;padding:0 8px;display:grid;place-items:center;border-radius:100px;background:var(--slate);color:#fff;font-size:13px;font-weight:800}
+.vbody h3{color:var(--green-dark);font-size:17px;line-height:1.3;text-align:left}
+.vdesc{margin-top:8px;color:var(--muted);font-size:14.5px}
+.vactions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.vbtn{min-height:44px;padding:0 14px;display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:100px;background:#e9eef2;color:var(--slate);font-family:inherit;font-size:14px;font-weight:700;line-height:1;white-space:nowrap;text-decoration:none;cursor:pointer}
+.vbtn:active{transform:scale(.97)}
+@media(max-width:560px){
+#video{padding-left:14px;padding-right:14px}
+.vcard{border-radius:16px}
+.vbtn{flex:1 1 calc(50% - 4px)}
+.vplay{width:50px;height:50px;font-size:20px}
+}
+@media(prefers-reduced-motion:reduce){.vplayer.loading::before{animation:none}.vposter img{animation:none;transition:none}}
+/* Buong-screen na viewer para sa phone: malaki ang espasyo kaya tama ang player ng Drive */
+.vviewer{position:fixed;left:0;top:0;width:100%;height:100vh;height:100dvh;z-index:10001;background:#000;display:none}
+.vviewer.open{display:block}
+.vframe{position:absolute;inset:0}
+.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:#000}
+.vframe.loading::before{content:"";position:absolute;top:50%;left:50%;width:34px;height:34px;margin:-17px 0 0 -17px;border:3px solid rgba(255,255,255,.25);border-top-color:var(--sky);border-radius:50%;animation:vspin .8s linear infinite}
+.vclose{position:absolute;z-index:3;top:calc(10px + env(safe-area-inset-top,0px));left:calc(10px + env(safe-area-inset-left,0px));width:44px;height:44px;border:0;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font-size:18px;line-height:1;cursor:pointer}
+.vclose:active{transform:scale(.94)}
+/* Vertical / Pahalang toggle */
+.vshape{position:absolute;z-index:3;top:calc(10px + env(safe-area-inset-top,0px));right:calc(10px + env(safe-area-inset-right,0px));min-height:44px;padding:0 16px;border:0;border-radius:100px;background:rgba(0,0,0,.6);color:#fff;font-family:inherit;font-size:14px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.vshape:active{transform:scale(.95)}
+.vinner{position:absolute;inset:0}
+.vbtn.vshape-card{background:var(--brand-sky);color:#10212b}
+/* Horizontal: kung nakatayo ang phone, iikot ang player nang 90 degrees para pahalang */
+@media(orientation:portrait){
+.vviewer.land .vinner{inset:auto;top:0;left:0;width:100vh;width:100dvh;height:100vw;height:100dvw;transform-origin:top left;transform:translateX(100vw) rotate(90deg);transform:translateX(100dvw) rotate(90deg)}
+}
+
+/* ===== FGRM ===== */
+#fgrm .fgrm-box{max-width:820px;margin:auto;background:var(--white);border:1px solid var(--border);border-radius:22px;padding:30px;box-shadow:0 12px 34px rgba(51,63,72,.08)}
+.fgrm-types{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:22px}
+.fgrm-type{position:relative}
+.fgrm-type input{position:absolute;opacity:0;inset:0;cursor:pointer;width:100%;height:100%;margin:0}
+.fgrm-type span{display:flex;flex-direction:column;align-items:center;gap:4px;padding:14px 6px;border:2px solid var(--border);border-radius:15px;background:var(--green-soft);font-weight:800;font-size:13.5px;text-align:center;color:var(--text);transition:.2s}
+.fgrm-type span b{font-size:24px;line-height:1}
+.fgrm-type input:checked+span{border-color:var(--sky);background:var(--green-light);box-shadow:0 0 0 3px rgba(98,181,229,.25)}
+.fgrm-type input:focus-visible+span{outline:3px solid var(--sky);outline-offset:2px}
+.fgrm-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fgrm-field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.fgrm-field.full{grid-column:1/-1}
+.fgrm-field label{font-weight:800;font-size:14px;color:var(--green-dark)}
+.fgrm-field label small{font-weight:600;color:var(--muted)}
+.fgrm-field input[type=text],.fgrm-field select,.fgrm-field textarea{width:100%;padding:12px 14px;border:1.5px solid var(--border);border-radius:12px;font:inherit;font-size:15px;color:var(--text);background:#fff;transition:.2s}
+.fgrm-field textarea{min-height:140px;resize:vertical}
+.fgrm-field input:focus,.fgrm-field select:focus,.fgrm-field textarea:focus{outline:none;border-color:var(--sky);box-shadow:0 0 0 3px rgba(98,181,229,.25)}
+.fgrm-count{align-self:flex-end;font-size:12px;color:var(--muted)}
+.fgrm-check{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.45;margin-bottom:14px;cursor:pointer}
+.fgrm-check input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:var(--slate)}
+.fgrm-note{background:var(--green-light);border-left:4px solid var(--sky);padding:12px 14px;border-radius:10px;font-size:13.5px;color:var(--green-dark);margin-bottom:18px}
+.fgrm-submit{width:100%;border:0;cursor:pointer;font-family:inherit}
+.fgrm-submit:disabled{opacity:.6;cursor:wait}
+.fgrm-status{margin-top:14px;padding:12px 14px;border-radius:12px;font-size:14px;font-weight:700;display:none}
+.fgrm-status.err{display:block;background:var(--red-light);color:#a02030}
+.fgrm-photo-btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px;border:2px dashed var(--sky);border-radius:14px;background:var(--green-soft);color:var(--green-dark);font-weight:800;cursor:pointer;transition:.2s}
+.fgrm-photo-btn:hover{background:var(--green-light)}
+.fgrm-thumbs{display:flex;flex-wrap:wrap;gap:10px}
+.fgrm-thumbs:empty{display:none}
+.fgrm-thumb{position:relative;width:92px;height:92px;border-radius:12px;overflow:hidden;border:1px solid var(--border)}
+.fgrm-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.fgrm-thumb button{position:absolute;top:4px;right:4px;width:24px;height:24px;border:0;border-radius:50%;background:rgba(29,37,43,.85);color:#fff;font-size:14px;line-height:1;cursor:pointer}
+.fgrm-hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.fgrm-done{text-align:center;padding:18px 6px;display:none}
+.fgrm-done .ok{font-size:54px}
+.fgrm-done h3{margin:8px 0;font-size:24px;color:var(--green-dark)}
+.fgrm-ref{display:inline-block;margin:12px 0;padding:10px 18px;border-radius:12px;background:var(--green-light);font-weight:900;letter-spacing:.5px;color:var(--green-dark);font-size:18px}
+@media(max-width:640px){#fgrm .fgrm-box{padding:20px 16px}.fgrm-types{grid-template-columns:1fr 1fr}.fgrm-grid{grid-template-columns:1fr;gap:0}}
+
+/* ===== BUDGET CALCULATOR ===== */
+#budget .bud-wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;max-width:1100px;margin:auto;align-items:start}
+.bud-card{background:var(--white);border:1px solid var(--border);border-radius:20px;padding:22px;box-shadow:0 10px 28px rgba(51,63,72,.07);margin-bottom:18px}
+.bud-card h3{margin:0 0 4px;font-size:18px;color:var(--green-dark)}
+.bud-card .bud-sub{margin:0 0 14px;font-size:13px;color:var(--muted)}
+.bud-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bud-f{display:flex;flex-direction:column;gap:5px;margin-bottom:12px}
+.bud-f.full{grid-column:1/-1}
+.bud-f label{font-weight:800;font-size:13.5px;color:var(--green-dark)}
+.bud-f small{font-weight:600;color:var(--muted)}
+.bud-f input,.bud-f select,.bud-line input{width:100%;padding:11px 12px;border:1.5px solid var(--border);border-radius:11px;font:inherit;font-size:15px;color:var(--text);background:#fff}
+.bud-f input:focus,.bud-f select:focus,.bud-line input:focus{outline:none;border-color:var(--sky);box-shadow:0 0 0 3px rgba(98,181,229,.25)}
+.bud-hide{display:none!important}
+.bud-group{margin:16px 0 6px;font-size:13px;font-weight:900;letter-spacing:.6px;text-transform:uppercase;color:var(--muted)}
+.bud-item{padding:12px 0;border-top:1px solid var(--border)}
+.bud-item:first-of-type{border-top:0}
+.bud-item-top{display:flex;justify-content:space-between;gap:10px;font-weight:800;font-size:14px;margin-bottom:8px;color:var(--green-dark)}
+.bud-item-top span:last-child{color:var(--muted);font-weight:700;white-space:nowrap}
+.bud-item-in{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bud-in{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--muted);font-weight:700}
+.bud-line{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--border);font-size:14px;font-weight:700;color:var(--green-dark)}
+.bud-line:first-of-type{border-top:0}
+.bud-line input{width:130px;flex:none;text-align:right}
+.bud-hint{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--green-light);border-left:4px solid var(--sky);font-size:13px;color:var(--green-dark)}
+.bud-results{position:sticky;top:92px}
+.bud-net{border-radius:20px;padding:22px;background:var(--green-dark);color:#fff;margin-bottom:14px}
+.bud-net .lbl{font-size:13px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;opacity:.8}
+.bud-net .val{font-size:36px;font-weight:900;margin:4px 0 8px;line-height:1.1;word-break:break-word}
+.bud-net.loss .val{color:#ff9aa5}
+.bud-net.gain .val{color:#9fe0ff}
+.bud-net .meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px}
+.bud-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.bud-stat{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:12px 14px}
+.bud-stat span{display:block;font-size:12px;font-weight:800;color:var(--muted)}
+.bud-stat b{display:block;font-size:17px;color:var(--green-dark);margin-top:2px;word-break:break-word}
+.bud-list{list-style:none;margin:0;padding:0}
+.bud-list li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid var(--border);font-size:14px}
+.bud-list li:first-child{border-top:0}
+.bud-list b{color:var(--green-dark)}
+.bud-bar{display:flex;height:16px;border-radius:100px;overflow:hidden;background:var(--green-soft);margin:6px 0 12px}
+.bud-bar i{display:block;height:100%;transition:width .3s}
+.bud-leg{list-style:none;margin:0;padding:0}
+.bud-leg li{display:flex;align-items:center;gap:8px;padding:5px 0;font-size:13.5px}
+.bud-leg li em{width:11px;height:11px;border-radius:3px;flex:none}
+.bud-leg li span{flex:1}
+.bud-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.bud-btns button{flex:1;min-width:140px;cursor:pointer;font-family:inherit;border:0}
+.bud-note{max-width:1100px;margin:6px auto 0;font-size:12.5px;color:var(--muted);line-height:1.5}
+@media(max-width:900px){#budget .bud-wrap{grid-template-columns:1fr}.bud-results{position:static}}
+@media(max-width:520px){.bud-grid{grid-template-columns:1fr}.bud-card{padding:18px 14px}.bud-net .val{font-size:30px}}
+@media print{body.bud-printing *{visibility:hidden!important}body.bud-printing #budget,body.bud-printing #budget *{visibility:visible!important}body.bud-printing #budget{position:absolute;left:0;top:0;width:100%;padding:0}body.bud-printing .bud-btns{display:none!important}body.bud-printing .bud-results{position:static}body.bud-printing .bud-wrap{grid-template-columns:1fr}}
 </style>
 
 </head>
@@ -2570,7 +2747,7 @@ HEADER
 </div>
 
 <span>
-Ostrom Climate • AWD
+Ostrom Climate Solution• AWD
 </span>
 
 </div>
@@ -2613,6 +2790,14 @@ Observation Well
 
 <li>
 <a href="#quiz">Quiz</a>
+</li>
+
+<li>
+<a href="#budget">Budget</a>
+</li>
+
+<li>
+<a href="#fgrm">FGRM</a>
 </li>
 
 </ul>
@@ -3279,7 +3464,7 @@ Panoorin ang mga video tungkol sa AWD at sa proyekto.
 </div>
 
 
-<div class="video-list" id="videoList"></div>
+<div class="vstack" id="vstack"></div>
 
 </section>
 
@@ -3734,6 +3919,268 @@ gabay sa inyong training at field activities.
 
 
 <!-- ======================================================
+RICE FARMING BUDGET & PROFIT CALCULATOR
+====================================================== -->
+
+<section id="budget">
+
+<div class="section-heading">
+
+<span class="section-label">
+BUDGET
+</span>
+
+<h2>
+Rice Farming Budget &amp; Profit Calculator
+</h2>
+
+<p>
+Tantiyahin ang gastos sa pagsasaka, kasama ang mga pataba at iba pang farm inputs, pati ang kita at ROI.
+Palitan ang mga numero ayon sa aktwal na presyo sa inyong lugar.
+</p>
+
+</div>
+
+<div class="bud-wrap">
+
+<div class="bud-inputs">
+
+<div class="bud-card">
+<h3>Farm Parameters</h3>
+<p class="bud-sub">Laki ng sakahan, uri ng lupa at inaasahang ani.</p>
+<div class="bud-grid">
+<div class="bud-f"><label for="b_ha">Laki ng sakahan <small>(ektarya)</small></label><input id="b_ha" type="number" inputmode="decimal" min="0" step="0.1" value="1"></div>
+<div class="bud-f"><label for="b_land">Uri ng lupa</label>
+<select id="b_land"><option value="irrigated">Irrigated (mataas ang ani)</option><option value="rainfed">Rainfed (mas mababa ang ani)</option></select></div>
+<div class="bud-f"><label for="b_est">Paraan ng pagtatanim</label>
+<select id="b_est"><option value="transplant">Transplanting (lipat-tanim)</option><option value="direct">Direct seeding (sabog-tanim)</option></select></div>
+<div class="bud-f"><label for="b_yield">Inaasahang ani <small>(kg bawat ektarya)</small></label><input id="b_yield" type="number" inputmode="decimal" min="0" step="50"></div>
+<div class="bud-f full"><label for="b_price">Farmgate price <small>(₱ bawat kg ng palay)</small></label><input id="b_price" type="number" inputmode="decimal" min="0" step="0.5"></div>
+</div>
+<div class="bud-hint" id="b_yieldHint"></div>
+</div>
+
+<div class="bud-card">
+<h3>A. Upa sa Lupa (Land Lease)</h3>
+<p class="bud-sub">Gastos bawat ektarya.</p>
+<div class="bud-grid">
+<div class="bud-f full"><label for="b_lease">Uri ng kasunduan</label>
+<select id="b_lease"><option value="fixed">Fixed cash lease (takdang halaga)</option><option value="share">Crop share (porsiyento ng ani)</option><option value="owned">Sariling lupa (walang upa)</option></select></div>
+<div class="bud-f full" id="b_fixedWrap"><label for="b_fixed">Fixed lease <small>(₱ bawat ektarya)</small></label><input id="b_fixed" type="number" inputmode="decimal" min="0" step="500"></div>
+<div class="bud-f full bud-hide" id="b_shareWrap"><label for="b_share">Share ng may-ari <small>(% ng ani; karaniwan 20–25%)</small></label><input id="b_share" type="number" inputmode="decimal" min="0" max="100" step="1"></div>
+</div>
+<div class="bud-hint">Linawin bago pumirma kung sino ang magbabayad ng irrigation fee (NIA o IA).</div>
+</div>
+
+<div class="bud-card">
+<h3>B. Farm Inputs</h3>
+<p class="bud-sub">Binhi, pataba at pesticides, bawat ektarya. 1 bag ng pataba = 50 kg.</p>
+
+<div class="bud-group">Binhi</div>
+<div class="bud-item" id="b_seedBox">
+<div class="bud-item-top"><span>Certified seed</span><span id="b_seedSub"></span></div>
+<div class="bud-item-in">
+<label class="bud-in">kg bawat ektarya<input id="b_seedkg" type="number" inputmode="decimal" min="0" step="1"></label>
+<label class="bud-in">₱ bawat kg<input id="b_seedprice" type="number" inputmode="decimal" min="0" step="1"></label>
+</div>
+</div>
+
+<div class="bud-group">Mga Pataba (Fertilizer)</div>
+<div id="b_fert"></div>
+<div class="bud-hint">Ang presyo ay tantiya batay sa lingguhang retail price ng Fertilizer and Pesticide Authority (FPA) noong Hulyo 2026. Palitan ayon sa presyo sa tindahan ninyo. Mainam na sundin ang rekomendasyon ng soil test o ng PhilRice Rice Crop Manager.</div>
+
+<div class="bud-group">Pesticides at iba pa</div>
+<div id="b_pest"></div>
+</div>
+
+<div class="bud-card">
+<h3>C. Labor at Machinery</h3>
+<p class="bud-sub">Gastos bawat ektarya.</p>
+<div id="b_labor"></div>
+<div class="bud-hint">Kung pump-irrigated, makakatulong ang AWD para mabawasan ang pagpapatubig at gastos sa gasolina.</div>
+</div>
+
+</div>
+
+<aside class="bud-results" aria-live="polite">
+
+<div class="bud-net" id="r_netBox">
+<div class="lbl" id="r_netLbl">Estimated net profit</div>
+<div class="val" id="r_net">₱ 0</div>
+<div class="meta"><span>ROI: <b id="r_roi">0%</b></span><span>Break-even ani: <b id="r_be">0 kg</b></span></div>
+</div>
+
+<div class="bud-stats">
+<div class="bud-stat"><span>Gross revenue</span><b id="r_gross">₱ 0</b></div>
+<div class="bud-stat"><span>Total expenses</span><b id="r_exp">₱ 0</b></div>
+</div>
+
+<div class="bud-card">
+<h3>Production Metrics</h3>
+<ul class="bud-list">
+<li><span>Total harvest</span><b id="r_kg">0 kg</b></li>
+<li><span>Total kaban (50 kg)</span><b id="r_kaban">0</b></li>
+<li><span>Metric tons</span><b id="r_mt">0</b></li>
+</ul>
+</div>
+
+<div class="bud-card">
+<h3>Cost Efficiency</h3>
+<ul class="bud-list">
+<li><span>Gastos bawat ektarya</span><b id="r_cha">₱ 0</b></li>
+<li><span>Gastos bawat kg</span><b id="r_ckg">₱ 0</b></li>
+<li><span>Gastos bawat kaban</span><b id="r_ckb">₱ 0</b></li>
+<li><span>Break-even na presyo bawat kg</span><b id="r_bep">₱ 0</b></li>
+</ul>
+</div>
+
+<div class="bud-card">
+<h3>Financial Breakdown</h3>
+<div class="bud-bar" id="r_bar"></div>
+<ul class="bud-leg" id="r_leg"></ul>
+<div class="bud-btns">
+<button type="button" class="btn btn-primary" id="b_copy">Kopyahin ang buod</button>
+<button type="button" class="btn btn-secondary" id="b_pdf">I-download bilang PDF</button>
+<button type="button" class="btn btn-secondary" id="b_reset">I-reset</button>
+</div>
+</div>
+
+</aside>
+
+</div>
+
+<p class="bud-note">
+Tantiya lamang ang resulta. Nag-iiba ang aktwal na kita ayon sa panahon, irigasyon, lupa, presyo ng inputs at presyo sa merkado. Inirerekomenda ang crop insurance sa PCIC. Hango ang disenyo ng calculator sa
+<a href="https://www.edelalon.com/kaban/budget.php" target="_blank" rel="noopener">Alon Kaban Rice Calculator</a>.
+</p>
+
+</section>
+
+
+
+<!-- ======================================================
+FGRM - FEEDBACK AND GRIEVANCE REDRESS MECHANISM
+====================================================== -->
+
+<section id="fgrm">
+
+<div class="section-heading">
+
+<span class="section-label">
+FGRM
+</span>
+
+<h2>
+Feedback and Grievance Redress Mechanism
+</h2>
+
+<p>
+May tanong, problema, reklamo o suhestiyon?
+Ipadala dito at direktang makakarating sa aming team.
+</p>
+
+</div>
+
+<div class="fgrm-box">
+
+<form id="fgrmForm" novalidate>
+
+<div class="fgrm-types" role="radiogroup" aria-label="Uri ng mensahe">
+<label class="fgrm-type"><input type="radio" name="type" value="Feedback" checked><span><b>💬</b>Feedback</span></label>
+<label class="fgrm-type"><input type="radio" name="type" value="Problema"><span><b>⚠️</b>Problema</span></label>
+<label class="fgrm-type"><input type="radio" name="type" value="Reklamo / Grievance"><span><b>📢</b>Reklamo</span></label>
+<label class="fgrm-type"><input type="radio" name="type" value="Suhestiyon"><span><b>💡</b>Suhestiyon</span></label>
+</div>
+
+<label class="fgrm-check">
+<input type="checkbox" id="fgrmAnon">
+<span><strong>Gusto kong manatiling anonymous.</strong> Hindi ko ilalagay ang pangalan at contact ko.</span>
+</label>
+
+<div class="fgrm-grid" id="fgrmIdentity">
+<div class="fgrm-field">
+<label for="fgrmName">Pangalan <small>(opsyonal)</small></label>
+<input type="text" id="fgrmName" autocomplete="name" maxlength="80">
+</div>
+<div class="fgrm-field">
+<label for="fgrmContact">Cellphone o Email <small>(para masagot ka namin)</small></label>
+<input type="text" id="fgrmContact" autocomplete="off" maxlength="80">
+</div>
+</div>
+
+<div class="fgrm-grid">
+<div class="fgrm-field">
+<label for="fgrmIA">Irrigators Association (IA)</label>
+<select id="fgrmIA">
+<option value="">Pumili ng IA...</option>
+<option>Barangayan Siete</option>
+<option>BM Capuso</option>
+<option>Kasangga ng Rang-ay</option>
+<option>MTG PLIVIRISCAF</option>
+<option>Ubbog ti Biag</option>
+<option>CASACCAFFT</option>
+<option>Guimba-Victoria</option>
+<option>Iba pa / Hindi sigurado</option>
+</select>
+</div>
+<div class="fgrm-field">
+<label for="fgrmPlace">Barangay / Lugar <small>(opsyonal)</small></label>
+<input type="text" id="fgrmPlace" maxlength="100">
+</div>
+<div class="fgrm-field full">
+<label for="fgrmTopic">Paksa</label>
+<select id="fgrmTopic">
+<option>AWD practice / Observation well</option>
+<option>Training o Seminar</option>
+<option>Bayad / Insentibo</option>
+<option>Asal ng staff</option>
+<option>Problema sa portal na ito</option>
+<option>Iba pa</option>
+</select>
+</div>
+</div>
+
+<div class="fgrm-field">
+<label for="fgrmMsg">Mensahe</label>
+<textarea id="fgrmMsg" maxlength="2000" placeholder="Ikuwento ang nangyari o ang suhestiyon mo. Kung puwede, isama ang petsa at lugar."></textarea>
+<span class="fgrm-count" id="fgrmCount">0 / 2000</span>
+</div>
+
+<div class="fgrm-field">
+<label for="fgrmPhoto">Litrato <small>(opsyonal, hanggang 3)</small></label>
+<label class="fgrm-photo-btn" for="fgrmPhoto">📷 Kumuha o pumili ng litrato</label>
+<input type="file" id="fgrmPhoto" accept="image/*" multiple class="fgrm-hp" tabindex="-1" style="position:absolute;left:-9999px">
+<div class="fgrm-thumbs" id="fgrmThumbs"></div>
+</div>
+
+<div class="fgrm-hp" aria-hidden="true"><label>Huwag punan<input type="text" id="fgrmHp" tabindex="-1" autocomplete="off"></label></div>
+
+<div class="fgrm-note">
+🔒 Kumpidensyal ang iyong ipapadala at gagamitin lamang para tugunan ang iyong concern.
+</div>
+
+<button type="submit" class="btn btn-primary fgrm-submit" id="fgrmBtn">Ipadala</button>
+
+<div class="fgrm-status" id="fgrmStatus" role="alert"></div>
+
+</form>
+
+<div class="fgrm-done" id="fgrmDone" tabindex="-1">
+<div class="ok">✅</div>
+<h3>Salamat! Natanggap na namin ang mensahe mo.</h3>
+<div>Reference number mo:</div>
+<div class="fgrm-ref" id="fgrmRef"></div>
+<p style="color:var(--muted);font-size:14px">I-screenshot o isulat ito kung sakaling mag-follow up ka.</p>
+<button type="button" class="btn btn-secondary" id="fgrmAgain" style="border:0;cursor:pointer;font-family:inherit">Magpadala ng bago</button>
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ======================================================
 FOOTER
 ====================================================== -->
 
@@ -3775,37 +4222,57 @@ Ostrom Climate Solutions, Inc. is not allowed.
 
 
 <script>
+/* LOGO: ilagay ang logo file (hal. logo.png) sa parehong folder ng Index.html.
+   Palitan ang pangalan dito kung iba ang file name. */
+const LOGO_SRC = "https://user78085.na.imgto.link/public/20261218/6df20cd405bc1fc43b9a4db0-ostrom-climate-solutions-inc-logo.avif";
+(function(){
+  const img = new Image();
+  img.alt = "Ostrom Climate logo";
+  img.onload = function(){
+    const mark = document.querySelector(".logo-mark");
+    if(mark){ mark.textContent = ""; mark.appendChild(img); document.querySelector(".logo").classList.add("has-logo"); }
+    const fl = document.querySelector(".footer-logo");
+    if(fl){ const c = img.cloneNode(); fl.textContent = " Ostrom Climate \u2022 AWD"; fl.prepend(c); }
+  };
+  img.src = LOGO_SRC;
+})();
+</script>
+
+<script>
 /* =========================================================
    MGA VIDEO: DITO MAGDAGDAG
    Kopyahin ang isang { ... }, idagdag sa listahan, at palitan
    ang title, description at link (Google Drive, YouTube o SharePoint).
    Huwag kalimutan ang kuwit (,) sa pagitan ng bawat video.
+   COVER PHOTO: kusang kinukuha mula sa YouTube/Drive. Kung gusto mo ng sarili mong
+   larawan, idagdag ang  cover: "images/pangalan.jpg"  (o link ng larawan).
+   Opsyonal din: duration: "3:45"  para may label sa cover.
 ========================================================= */
 const VIDEOS = [
   {
     title: "Alternate Wetting and Drying",
     description: "Paano ginagamit ang AWD at Observation Well sa palayan.",
-    link: "https://drive.google.com/file/d/1jUREK-LLd3pTbu5aTsRV44eJQ_F2LSnA/view"
+    link: "https://youtu.be/QGWN9S6DUdw"
   },
   {
     title: "Carbon Farm",
-    link: "https://drive.google.com/file/d/1U5gVmyOqVXSKw9VX4yZhZkcBL7RbqXnp/view?usp=sharing"
+    link: "https://youtu.be/NTmSmuyufHs"
   },
   {
     title: "GHG Sampling",
-    link: "https://drive.google.com/file/d/1PJ1bQfFiKA-0wehuR8r11pcDJuPTZzEb/view?usp=sharing"
+    link: "https://youtu.be/8AVSkqXDSCo"
   },
   {
     title: "Ostrom Company",
-    link: "https://drive.google.com/file/d/1ceRAlr10aWD9IrDos3FD9tfLptkxkjhk/view?usp=sharing"
+    link: "https://youtu.be/pR2E5f6NXS8"
   },
   {
     title: "Proyekto ng Ostrom",
-    link: "https://drive.google.com/file/d/1N-d8IXqR8cs5fuLdI7ZZr94khePW_wTh/view?usp=sharing"
+    link: "https://youtu.be/lAGuvDPuHlY"
   },
   {
     title: "Paano sumali sa proyekto video",
-    link: "https://drive.google.com/file/d/1uOpPQRC2PIZb-I-Y5aMQGRZouMNiMF7-/view?usp=sharing"
+    link: "https://youtu.be/Kjwm-AjtRGI"
   }
 ];
 
@@ -3830,28 +4297,154 @@ function makeFrame(link, title){
   return f;
 }
 
-VIDEOS.forEach(video => {
-  const card = document.createElement("article");
-  card.className = "video-learning";
-  card.innerHTML = '<div class="youtube-player"></div><div class="video-info"><h3></h3><p></p></div>';
-  card.querySelector("h3").textContent = video.title;
-  card.querySelector("p").textContent = video.description || "";
-  const box = card.querySelector(".youtube-player");
-  if(video.link.includes("sharepoint.com") && !video.link.includes("embed.aspx")){
-    const a = document.createElement("a");
-    a.href = video.link;
-    a.target = "_blank";
-    a.rel = "noopener";
-    a.className = "btn btn-primary";
-    a.textContent = "\u25B6 Panoorin ang video";
-    a.style.marginTop = "10px";
-    a.style.width = "100%";
-    box.remove();
-    card.querySelector(".video-info").appendChild(a);
+const $=id=>document.getElementById(id);
+const driveId=l=>(l.match(/drive\.google\.com\/file\/d\/([\w-]+)/)||[])[1];
+const isShare=l=>l.includes("sharepoint.com")&&!l.includes("embed.aspx");
+const stack=$("vstack");
+const cards=[];
+const ytId=l=>(l.match(/(?:youtu\.be\/|[?&]v=|shorts\/|embed\/)([\w-]{11})/)||[])[1];
+/* Cover photo: 1) sariling "cover" mo, 2) Google Drive, 3) YouTube. Sunod-sunod ang fallback. */
+function thumbUrls(v){
+  if(v.cover)return [v.cover];
+  const d=driveId(v.link);
+  if(d)return ["https://drive.google.com/thumbnail?id="+d+"&sz=w640"];
+  const y=ytId(v.link);
+  if(y)return ["https://i.ytimg.com/vi/"+y+"/maxresdefault.jpg","https://i.ytimg.com/vi/"+y+"/hqdefault.jpg"];
+  return [];
+}
+function thumbUrl(v){return thumbUrls(v)[0]||""}
+function shapeOf(v){
+  return v.ratio==="vertical"||v.ratio==="wide"?v.ratio:(v._shape||"wide");
+}
+let current=null;
+
+function showPoster(c){
+  const v=c.v,box=c.box;
+  box.innerHTML="";box.classList.remove("loading");
+  const b=document.createElement("button");b.type="button";b.className="vposter";
+  b.setAttribute("aria-label","Panoorin: "+v.title);
+  const urls=thumbUrls(v);
+  const tryCover=i=>{
+    if(i>=urls.length)return;
+    const im=new Image();im.alt="";im.decoding="async";im.referrerPolicy="no-referrer";
+    /* maxresdefault na wala ay 120px na placeholder lang: lumipat sa susunod */
+    im.onload=()=>{if(im.naturalWidth<=120&&i<urls.length-1){tryCover(i+1);return}b.prepend(im)};
+    im.onerror=()=>tryCover(i+1);
+    im.src=urls[i];
+  };
+  tryCover(0);
+  b.insertAdjacentHTML("beforeend",'<span class="vplay">\u25B6</span>');
+  if(v.duration){const lb=document.createElement("span");lb.className="vlabel";lb.textContent=v.duration;b.appendChild(lb)}
+  b.onclick=()=>play(c);
+  box.appendChild(b);
+}
+const phoneMQ=window.matchMedia("(max-width:850px),(pointer:coarse)");
+const viewer=document.createElement("div");
+viewer.className="vviewer";viewer.setAttribute("role","dialog");viewer.setAttribute("aria-label","Video player");
+viewer.innerHTML='<div class="vinner"><div class="vframe"></div><button type="button" class="vclose" aria-label="Isara ang video">\u2715</button><button type="button" class="vshape" aria-label="Horizontal o nakatayong view"></button></div>';
+document.body.appendChild(viewer);
+const vframe=viewer.querySelector(".vframe");
+const vshapeBtn=viewer.querySelector(".vshape");
+let landscape=false;
+function syncViewerShape(){
+  viewer.classList.toggle("land",landscape);
+  vshapeBtn.textContent=landscape?"\u25AF Nakatayo":"\u21BB Horizontal";
+}
+function setLandscape(on){
+  landscape=on;syncViewerShape();
+  if(on){
+    /* subukang i-lock ang phone sa landscape; kung hindi suportado, iikot ng CSS ang player */
+    const go=viewer.requestFullscreen||viewer.webkitRequestFullscreen;
+    const lock=()=>{try{screen.orientation&&screen.orientation.lock&&screen.orientation.lock("landscape").catch(()=>{})}catch(e){}};
+    try{const r=go&&go.call(viewer);if(r&&r.then)r.then(lock).catch(()=>{});else lock()}catch(e){lock()}
   }else{
-    box.appendChild(makeFrame(video.link, video.title));
+    try{screen.orientation&&screen.orientation.unlock&&screen.orientation.unlock()}catch(e){}
+    if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
   }
-  document.getElementById("videoList").appendChild(card);
+}
+vshapeBtn.onclick=()=>setLandscape(!landscape);
+function openViewer(c,land){
+  const v=c.v;
+  current=c;landscape=!!land;syncViewerShape();
+  if(land)setLandscape(true);
+  vframe.innerHTML="";
+  const f=makeFrame(v.link,v.title);
+  f.loading="eager";
+  vframe.classList.add("loading");
+  f.addEventListener("load",()=>vframe.classList.remove("loading"));
+  vframe.appendChild(f);
+  if(!viewer.classList.contains("open")){
+    viewer.classList.add("open");
+    document.documentElement.style.overflow="hidden";
+    history.pushState({vv:1},"");
+  }
+}
+function closeViewer(fromPop){
+  if(!viewer.classList.contains("open"))return;
+  viewer.classList.remove("open");
+  current=null;
+  if(landscape)setLandscape(false);
+  landscape=false;viewer.classList.remove("land");
+  vframe.innerHTML="";vframe.classList.remove("loading");
+  document.documentElement.style.overflow="";
+  if(!fromPop&&history.state&&history.state.vv)history.back();
+}
+viewer.querySelector(".vclose").onclick=()=>closeViewer();
+window.addEventListener("popstate",()=>closeViewer(true));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeViewer()});
+function play(c){
+  const v=c.v;
+  if(isShare(v.link)){window.open(v.link,"_blank","noopener");return}
+  if(phoneMQ.matches){openViewer(c);return}
+  /* isa lang ang tumutugtog: ibalik sa poster ang iba para makatipid sa data */
+  cards.forEach(o=>{if(o!==c&&o.box.querySelector("iframe"))showPoster(o)});
+  c.box.innerHTML="";
+  const f=makeFrame(v.link,v.title);
+  f.loading="eager";
+  c.box.classList.add("loading");
+  f.addEventListener("load",()=>c.box.classList.remove("loading"));
+  c.box.appendChild(f);
+}
+function applyShape(c){
+  c.box.classList.toggle("vertical",shapeOf(c.v)==="vertical");
+}
+function detectShape(c){
+  const v=c.v;
+  if(v.ratio==="vertical"||v.ratio==="wide")return;
+  if(ytId(v.link)&&!v.cover)return;
+  const t=thumbUrl(v);if(!t)return;
+  const im=new Image();im.referrerPolicy="no-referrer";
+  im.onload=()=>{if(im.naturalWidth&&im.naturalHeight){v._shape=im.naturalHeight>im.naturalWidth?"vertical":"wide";applyShape(c)}};
+  im.src=t;
+}
+const fsOK=document.fullscreenEnabled||document.webkitFullscreenEnabled;
+VIDEOS.forEach((v,i)=>{
+  v.title=v.title||("Video "+(i+1));
+  const el=document.createElement("article");el.className="vcard";
+  el.innerHTML='<div class="vplayer"></div><div class="vbody"><div class="vtop"><span class="vnum"></span><h3></h3></div><p class="vdesc"></p><div class="vactions"></div></div>';
+  el.querySelector(".vnum").textContent=i+1;
+  el.querySelector("h3").textContent=v.title;
+  const d=el.querySelector(".vdesc");if(v.description)d.textContent=v.description;else d.remove();
+  const c={v:v,box:el.querySelector(".vplayer")};
+  const acts=el.querySelector(".vactions");
+  const sb=document.createElement("button");sb.type="button";sb.className="vbtn vshape-card";
+  sb.textContent="\u2194 Horizontal";
+  sb.onclick=()=>{
+    if(isShare(v.link)){window.open(v.link,"_blank","noopener");return}
+    if(phoneMQ.matches){openViewer(c,true);return}
+    if(!c.box.querySelector("iframe"))play(c);
+    if(fsOK)(c.box.requestFullscreen||c.box.webkitRequestFullscreen).call(c.box);
+  };
+  acts.appendChild(sb);
+  if(fsOK||true){
+    const fb=document.createElement("button");fb.type="button";fb.className="vbtn";fb.textContent="\u26F6 Buong screen";
+    fb.onclick=()=>{if(phoneMQ.matches){openViewer(c);return}if(!c.box.querySelector("iframe"))play(c);if(fsOK)(c.box.requestFullscreen||c.box.webkitRequestFullscreen).call(c.box)};
+    acts.appendChild(fb);
+  }
+  const ob=document.createElement("a");ob.className="vbtn";ob.target="_blank";ob.rel="noopener";ob.href=v.link;ob.textContent=driveId(v.link)?"\u2601 Buksan sa Drive":ytId(v.link)?"\u25B6 Buksan sa YouTube":"\u2197 Buksan ang link";
+  acts.appendChild(ob);
+  cards.push(c);stack.appendChild(el);
+  applyShape(c);showPoster(c);detectShape(c);
 });
 
 const obs = document.querySelector(".observation-video");
@@ -5322,11 +5915,12 @@ onclick="resetDailyQuiz()">
 `;
 
 
+if(score===total){ showCertificateForm(result); }
 result.style.background =
-"#e9f7ef";
+"#e8f4fb";
 
 result.style.color =
-"#064c2c";
+"#27323a";
 
 
 result.scrollIntoView({
@@ -5484,6 +6078,471 @@ generateQuiz();
 </script>
 
 
+<script>
+/* =========================================================
+   CERTIFICATE (para sa PERFECT SCORE)
+========================================================= */
+function showCertificateForm(result){
+  const box = document.createElement("div");
+  box.className = "cert-box";
+  box.innerHTML =
+    '<h3>\uD83C\uDF93 Kunin ang iyong Certificate!</h3>' +
+    '<p>Isulat ang buong pangalan mo para sa certificate.</p>' +
+    '<input type="text" id="certName" maxlength="40" placeholder="Hal. Juan Dela Cruz" autocomplete="name">' +
+    '<div class="cert-actions"><button type="button" id="certMake">Gumawa ng Certificate</button>' +
+    '<button type="button" class="alt" id="certSave" style="display:none">\u2B07 I-save (PNG)</button></div>' +
+    '<canvas id="certCanvas" width="1600" height="1130"></canvas>';
+  result.appendChild(box);
+  document.getElementById("certMake").onclick = makeCertificate;
+  document.getElementById("certName").addEventListener("keydown", e => { if(e.key === "Enter") makeCertificate(); });
+}
+
+function makeCertificate(){
+  const input = document.getElementById("certName");
+  const name = input.value.trim().replace(/\s+/g," ");
+  if(!name){ input.focus(); input.style.borderColor = "#FA4616"; return; }
+  const logo = new Image();
+  logo.crossOrigin = "anonymous";
+  let done = false;
+  const go = ok => { if(done) return; done = true; drawCertificate(name, ok ? logo : null); };
+  logo.onload = () => go(true);
+  logo.onerror = () => go(false);
+  logo.src = (typeof LOGO_SRC !== "undefined") ? LOGO_SRC : "";
+  setTimeout(() => go(false), 4000);
+}
+
+function drawCertificate(name, logo){
+  const c = document.getElementById("certCanvas"), x = c.getContext("2d");
+  const W = c.width, H = c.height, SLATE = "#333F48", SKY = "#62B5E5", ORANGE = "#FA4616", GREY = "#C8C9C7";
+  const SANS = '"Segoe UI", Arial, sans-serif';
+  x.fillStyle = "#fff"; x.fillRect(0,0,W,H);
+  x.fillStyle = "#f5f9fc"; x.fillRect(60,60,W-120,H-120);
+  x.strokeStyle = SLATE; x.lineWidth = 14; x.strokeRect(40,40,W-80,H-80);
+  x.strokeStyle = SKY; x.lineWidth = 4; x.strokeRect(70,70,W-140,H-140);
+  x.fillStyle = SKY; x.fillRect(0,0,W,22); x.fillStyle = ORANGE; x.fillRect(0,H-22,W,22);
+  x.textAlign = "center"; x.textBaseline = "alphabetic";
+
+  let y = 130;
+  if(logo){
+    const h = 130, w = Math.min(420, logo.width/logo.height*h);
+    x.drawImage(logo, W/2-w/2, y, w, h);
+  }else{
+    x.fillStyle = SLATE; x.font = "800 44px "+SANS; x.fillText("OSTROM CLIMATE", W/2, y+70);
+  }
+  x.fillStyle = SLATE; x.font = "800 82px Georgia, serif"; x.fillText("CERTIFICATE", W/2, 400);
+  x.fillStyle = SKY; x.font = "700 34px "+SANS; x.fillText("O F   C O M P L E T I O N", W/2, 455);
+  x.fillStyle = ORANGE; x.fillRect(W/2-80, 485, 160, 6);
+
+  x.fillStyle = "#5f6b75"; x.font = "28px "+SANS; x.fillText("Ito ay buong pagmamalaking iginagawad kay", W/2, 560);
+
+  let size = 120; x.font = "italic 700 "+size+"px Georgia, serif";
+  while(x.measureText(name).width > W-300 && size > 40){ size -= 4; x.font = "italic 700 "+size+"px Georgia, serif"; }
+  x.fillStyle = SLATE; x.fillText(name, W/2, 700);
+  x.strokeStyle = GREY; x.lineWidth = 3; x.beginPath(); x.moveTo(300,730); x.lineTo(W-300,730); x.stroke();
+
+  x.fillStyle = "#333F48"; x.font = "30px "+SANS;
+  x.fillText("dahil sa matagumpay na pagtatapos ng", W/2, 800);
+  x.font = "800 38px "+SANS; x.fillText("Alternate Wetting and Drying (AWD) Farmer Learning Quiz", W/2, 856);
+  x.fillStyle = ORANGE; x.font = "800 34px "+SANS; x.fillText("PERFECT SCORE: 10 / 10", W/2, 916);
+
+  const date = new Date().toLocaleDateString("fil-PH",{year:"numeric",month:"long",day:"numeric"});
+  x.fillStyle = "#333F48"; x.font = "26px "+SANS; x.textAlign = "left";
+  x.fillText(date, 220, 1024);
+  x.strokeStyle = GREY; x.beginPath(); x.moveTo(200,1036); x.lineTo(560,1036); x.stroke();
+  x.fillStyle = "#5f6b75"; x.font = "20px "+SANS; x.fillText("Petsa", 220, 1066);
+
+  x.textAlign = "right"; x.fillStyle = "#333F48"; x.font = "26px "+SANS;
+  x.fillText("Ostrom Climate Solutions, Inc.", W-220, 1024);
+  x.beginPath(); x.moveTo(W-620,1036); x.lineTo(W-200,1036); x.stroke();
+  x.fillStyle = "#5f6b75"; x.font = "20px "+SANS; x.fillText("Nagbigay", W-220, 1066);
+
+  c.style.display = "block";
+  const save = document.getElementById("certSave");
+  save.style.display = "inline-block";
+  save.onclick = () => {
+    c.toBlob(b => {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(b);
+      a.download = "AWD-Certificate-" + name.replace(/[^\w]+/g,"-") + ".png";
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    }, "image/png");
+  };
+  c.scrollIntoView({behavior:"smooth", block:"center"});
+}
+</script>
+
+
+<script>
+/* ============ FGRM: kusang nagpapadala sa email mo ============
+   1) Palitan ang FGRM_EMAIL sa ibaba ng email mo.
+   2) I-upload ang portal sa hosting (hindi gagana kapag binuksan lang bilang file).
+   3) Ang UNANG submission ay magpapadala ng activation email mula sa FormSubmit
+      sa inbox mo. I-click ang "Activate". Pagkatapos nito, automatic na ang lahat. */
+const FGRM_EMAIL = "PALITAN-NG-EMAIL-MO@example.com";
+(function(){
+  const $ = id => document.getElementById(id);
+  const form=$("fgrmForm"); if(!form) return;
+  const msg=$("fgrmMsg"), status=$("fgrmStatus"), btn=$("fgrmBtn");
+  const anon=$("fgrmAnon"), ident=$("fgrmIdentity");
+  msg.addEventListener("input",()=>{$("fgrmCount").textContent=msg.value.length+" / 2000"});
+  anon.addEventListener("change",()=>{
+    ident.style.display=anon.checked?"none":"";
+    if(anon.checked){$("fgrmName").value="";$("fgrmContact").value=""}
+  });
+  /* ---- Litrato ---- */
+  const MAX_PHOTOS=3, photoIn=$("fgrmPhoto"), thumbs=$("fgrmThumbs");
+  let photos=[];
+  function drawThumbs(){
+    thumbs.innerHTML="";
+    photos.forEach((f,i)=>{
+      const d=document.createElement("div");d.className="fgrm-thumb";
+      const im=new Image();im.alt="Litrato "+(i+1);im.src=URL.createObjectURL(f);
+      im.onload=()=>URL.revokeObjectURL(im.src);
+      const x=document.createElement("button");x.type="button";x.textContent="\u00D7";x.setAttribute("aria-label","Alisin ang litrato");
+      x.onclick=()=>{photos.splice(i,1);drawThumbs()};
+      d.append(im,x);thumbs.appendChild(d);
+    });
+  }
+  photoIn.addEventListener("change",()=>{
+    for(const f of photoIn.files){ if(photos.length<MAX_PHOTOS && /^image\//.test(f.type)) photos.push(f); }
+    photoIn.value=""; drawThumbs();
+  });
+  /* paliitin ang litrato (max 1600px) para magkasya sa email */
+  async function shrink(f){
+    try{
+      const bmp=await createImageBitmap(f);
+      const k=Math.min(1,1600/Math.max(bmp.width,bmp.height));
+      const c=document.createElement("canvas");c.width=Math.round(bmp.width*k);c.height=Math.round(bmp.height*k);
+      c.getContext("2d").drawImage(bmp,0,0,c.width,c.height);
+      const blob=await new Promise(r=>c.toBlob(r,"image/jpeg",.8));
+      if(blob) return blob;
+    }catch(_){}
+    return f.size<4e6?f:null;
+  }
+  function showErr(t){status.textContent=t;status.className="fgrm-status err"}
+  function refNo(){
+    const d=new Date(),p=n=>String(n).padStart(2,"0");
+    const r=Math.random().toString(36).slice(2,6).toUpperCase();
+    return "FGRM-"+d.getFullYear()+p(d.getMonth()+1)+p(d.getDate())+"-"+r;
+  }
+  form.addEventListener("submit",async e=>{
+    e.preventDefault(); status.className="fgrm-status";
+    if($("fgrmHp").value) return; /* bot */
+    const text=msg.value.trim();
+    if(text.length<10){showErr("Pakisulat ang mensahe mo (kahit 10 letra man lang).");msg.focus();return}
+    if(!$("fgrmIA").value){showErr("Pakipili ang Irrigators Association mo.");$("fgrmIA").focus();return}
+    if(/PALITAN-NG-EMAIL/.test(FGRM_EMAIL)){showErr("Hindi pa nakaset ang email ng receiver. Ilagay ang email sa FGRM_EMAIL sa code.");return}
+    try{
+      const last=+localStorage.getItem("fgrmLast")||0;
+      if(Date.now()-last<30000){showErr("Sandali lang po. Maghintay ng ilang segundo bago magpadala ulit.");return}
+    }catch(_){}
+    const type=form.querySelector("input[name=type]:checked").value;
+    const ref=refNo();
+    const contact=$("fgrmContact").value.trim();
+    const body={
+      _subject:"["+ref+"] FGRM - "+type,
+      _template:"table",
+      _captcha:"false",
+      "Reference No.":ref,
+      "Uri":type,
+      "Irrigators Association":$("fgrmIA").value||"(hindi pinili)",
+      "Paksa":$("fgrmTopic").value,
+      "Pangalan":anon.checked?"ANONYMOUS":($("fgrmName").value.trim()||"(hindi inilagay)"),
+      "Contact":anon.checked?"ANONYMOUS":(contact||"(hindi inilagay)"),
+      "Barangay / Lugar":$("fgrmPlace").value.trim()||"(hindi inilagay)",
+      "Mensahe":text,
+      "Petsa":new Date().toLocaleString("en-PH")
+    };
+    if(!anon.checked && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(contact)) body.email=contact; /* para ma-reply mo agad */
+    btn.disabled=true; btn.textContent="Ipinapadala...";
+    try{
+      if(photos.length){
+        /* May litrato: multipart ang kailangan (hindi sinusuportahan ng AJAX endpoint) */
+        const fd=new FormData();
+        Object.keys(body).forEach(k=>fd.append(k,body[k]));
+        let total=0;
+        for(let i=0;i<photos.length;i++){
+          const b=await shrink(photos[i]);
+          if(!b) throw Object.assign(new Error("Hindi mabasa o masyadong malaki ang litrato #"+(i+1)+"."),{fromServer:true});
+          total+=b.size;
+          fd.append("attachment",b,"litrato-"+(i+1)+".jpg");
+        }
+        if(total>9e6) throw Object.assign(new Error("Masyadong malaki ang mga litrato. Bawasan ang bilang."),{fromServer:true});
+        await fetch("https://formsubmit.co/"+encodeURIComponent(FGRM_EMAIL),{method:"POST",body:fd,mode:"no-cors"});
+        /* no-cors: hindi mababasa ang sagot, kaya kapag walang network error ay ituturing na naipadala */
+        try{localStorage.setItem("fgrmLast",String(Date.now()))}catch(_){}
+        $("fgrmRef").textContent=ref;
+        form.style.display="none"; $("fgrmDone").style.display="block"; $("fgrmDone").focus();
+        return;
+      }
+      const res=await fetch("https://formsubmit.co/ajax/"+encodeURIComponent(FGRM_EMAIL),{
+        method:"POST",
+        headers:{"Content-Type":"application/json","Accept":"application/json"},
+        body:JSON.stringify(body)
+      });
+      const data=await res.json().catch(()=>({}));
+      if(!res.ok || data.success==="false" || data.success===false){
+        const e=new Error(data.message||("HTTP "+res.status)); e.fromServer=true; throw e;
+      }
+      try{localStorage.setItem("fgrmLast",String(Date.now()))}catch(_){}
+      $("fgrmRef").textContent=ref;
+      form.style.display="none"; $("fgrmDone").style.display="block"; $("fgrmDone").focus();
+    }catch(err){
+      let m;
+      if(err.fromServer){
+        m="Sinagot ng email service: \""+err.message+"\"";
+        if(/activat/i.test(err.message)) m+=" \u2192 Buksan ang email mo (tingnan din ang Spam), hanapin ang mensahe mula sa FormSubmit at i-click ang Activate, tapos subukan ulit.";
+      }else if(location.protocol==="file:"){
+        m="Hindi gagana ang pagpapadala kapag binuksan lang bilang file. I-upload muna ang portal sa hosting (https) at doon subukan.";
+      }else if(!navigator.onLine){
+        m="Walang internet. Pakisuri ang connection at subukan ulit.";
+      }else{
+        m="Hindi maabot ang email service (maaaring naka-block ang formsubmit.co sa network o sa hosting na gamit mo).";
+      }
+      const sub=encodeURIComponent(body._subject);
+      const mb=encodeURIComponent("Uri: "+type+"\nPaksa: "+body["Paksa"]+"\nLugar: "+body["Barangay / Lugar"]+"\n\n"+text+"\nIA: "+body["Irrigators Association"]+"\n\nRef: "+ref+(photos.length?"\n(Hindi makakasama ang litrato; i-attach mo na lang.)":""));
+      showErr(m);
+      status.insertAdjacentHTML("beforeend",'<br><a href="mailto:'+FGRM_EMAIL+'?subject='+sub+'&body='+mb+'" style="color:inherit;text-decoration:underline">Ipadala na lang gamit ang email app ko</a>');
+      console.error("FGRM send failed:",err);
+    }finally{
+      btn.disabled=false; btn.textContent="Ipadala";
+    }
+  });
+  $("fgrmAgain").addEventListener("click",()=>{
+    form.reset(); photos=[]; drawThumbs(); ident.style.display=""; $("fgrmCount").textContent="0 / 2000";
+    $("fgrmDone").style.display="none"; form.style.display="";
+  });
+})();
+</script>
+
+<script>
+/* ============ BUDGET & PROFIT CALCULATOR ============ */
+(function(){
+  const $=id=>document.getElementById(id);
+  if(!$("b_ha")) return;
+  const KG_PER_KABAN=50;
+  const DEF={irrigated:4850,rainfed:4200};
+  const FERT=[
+    {k:"urea",n:"Urea (46-0-0)",b:3,p:2500},
+    {k:"c14",n:"Complete (14-14-14)",b:3,p:1900},
+    {k:"amsul",n:"Ammosul (21-0-0)",b:0,p:1250},
+    {k:"amphos",n:"Ammophos (16-20-0)",b:0,p:1750},
+    {k:"mop",n:"Muriate of Potash (0-0-60)",b:1,p:1700},
+    {k:"org",n:"Organikong pataba / compost",b:0,p:500}
+  ];
+  const PEST=[
+    {k:"herb",n:"Herbicide (pamatay-damo)",c:1500},
+    {k:"insect",n:"Insecticide",c:1200},
+    {k:"fungi",n:"Fungicide",c:1000},
+    {k:"snail",n:"Molluscicide (kuhol)",c:500},
+    {k:"othermat",n:"Iba pang inputs (foliar, micronutrients)",c:0}
+  ];
+  const LABOR=[
+    {k:"prep",n:"Paghahanda ng lupa (araro, suyod)",c:5500},
+    {k:"plant",n:"Pagtatanim / paghahasik",c:4500},
+    {k:"apply",n:"Pag-aabono at pag-i-spray (labor)",c:2500},
+    {k:"irrig",n:"Irrigation fee (IA / NIA)",c:2500},
+    {k:"fuel",n:"Gasolina at pagbomba ng tubig",c:2000},
+    {k:"harv",n:"Pag-ani at paggiik",c:7000},
+    {k:"haul",n:"Hauling at pagpapatuyo",c:1500}
+  ];
+  const peso=(n,d=0)=>"₱ "+n.toLocaleString("en-PH",{minimumFractionDigits:d,maximumFractionDigits:d});
+  const num=(n,d=0)=>n.toLocaleString("en-PH",{minimumFractionDigits:d,maximumFractionDigits:d});
+  const val=id=>Math.max(0,parseFloat($(id).value)||0);
+
+  function build(){
+    $("b_fert").innerHTML=FERT.map(f=>`
+      <div class="bud-item"><div class="bud-item-top"><span>${f.n}</span><span id="fs_${f.k}">₱ 0</span></div>
+      <div class="bud-item-in">
+        <label class="bud-in">bags bawat ektarya<input id="fb_${f.k}" type="number" inputmode="decimal" min="0" step="0.5" value="${f.b}"></label>
+        <label class="bud-in">₱ bawat bag<input id="fp_${f.k}" type="number" inputmode="decimal" min="0" step="10" value="${f.p}"></label>
+      </div></div>`).join("");
+    const line=(pre,a)=>a.map(x=>`<div class="bud-line"><label for="${pre}_${x.k}">${x.n}</label><input id="${pre}_${x.k}" type="number" inputmode="decimal" min="0" step="100" value="${x.c}"></div>`).join("");
+    $("b_pest").innerHTML=line("pc",PEST);
+    $("b_labor").innerHTML=line("lc",LABOR);
+  }
+  function defaults(){
+    $("b_ha").value=1;$("b_land").value="irrigated";$("b_est").value="transplant";
+    $("b_yield").value=DEF.irrigated;$("b_price").value=19;
+    $("b_lease").value="fixed";$("b_fixed").value=12000;$("b_share").value=20;
+    $("b_seedkg").value=40;$("b_seedprice").value=40;
+    build();
+  }
+  let last=null;
+  function calc(){
+    const ha=val("b_ha"),yld=val("b_yield"),price=val("b_price");
+    const harvest=ha*yld,gross=harvest*price;
+    const lease=$("b_lease").value;
+    $("b_fixedWrap").classList.toggle("bud-hide",lease!=="fixed");
+    $("b_shareWrap").classList.toggle("bud-hide",lease!=="share");
+    const sharePct=Math.min(100,val("b_share"))/100;
+    const leaseCost=lease==="fixed"?ha*val("b_fixed"):lease==="share"?sharePct*gross:0;
+    const seeds=ha*val("b_seedkg")*val("b_seedprice");
+    $("b_seedSub").textContent=peso(val("b_seedkg")*val("b_seedprice"))+" / ha";
+    let fert=0;const dF=[],dP=[],dL=[];
+    FERT.forEach(f=>{const b=val("fb_"+f.k),pr=val("fp_"+f.k),c=b*pr;fert+=c;$("fs_"+f.k).textContent=peso(c)+" / ha";if(c>0)dF.push({n:f.n+" ("+num(b,1)+" bags x PHP "+num(pr)+")",ha:c})});
+    fert*=ha;
+    let pest=0;PEST.forEach(x=>{const c=val("pc_"+x.k);pest+=c;if(c>0)dP.push({n:x.n,ha:c})});pest*=ha;
+    let labor=0;LABOR.forEach(x=>{const c=val("lc_"+x.k);labor+=c;if(c>0)dL.push({n:x.n,ha:c})});labor*=ha;
+    const exp=leaseCost+seeds+fert+pest+labor;
+    const net=gross-exp;
+    const roi=exp>0?net/exp*100:0;
+    /* break-even ani: kapag crop share, bumababa ang kita bawat kg ng (1 - share) */
+    const fixedLike=exp-(lease==="share"?leaseCost:0);
+    const perKg=price*(1-(lease==="share"?sharePct:0));
+    const be=perKg>0?fixedLike/perKg:0;
+    const kaban=harvest/KG_PER_KABAN;
+    $("r_net").textContent=(net<0?"- ":"")+peso(Math.abs(net));
+    $("r_netLbl").textContent=net<0?"Estimated net loss (lugi)":"Estimated net profit";
+    $("r_netBox").className="bud-net "+(net<0?"loss":"gain");
+    $("r_roi").textContent=num(roi,1)+"%";
+    $("r_be").textContent=num(be)+" kg";
+    $("r_gross").textContent=peso(gross);$("r_exp").textContent=peso(exp);
+    $("r_kg").textContent=num(harvest)+" kg";$("r_kaban").textContent=num(kaban,1);$("r_mt").textContent=num(harvest/1000,2);
+    $("r_cha").textContent=ha>0?peso(exp/ha):"₱ 0";
+    $("r_ckg").textContent=harvest>0?peso(exp/harvest,2):"₱ 0";
+    $("r_ckb").textContent=harvest>0?peso(exp/harvest*KG_PER_KABAN):"₱ 0";
+    $("r_bep").textContent=harvest>0?peso(exp/harvest,2):"₱ 0";
+    const parts=[["Upa sa lupa",leaseCost,"#FA4616"],["Binhi",seeds,"#f5c84b"],["Pataba",fert,"#62B5E5"],["Pesticides at iba pa",pest,"#8aa0ad"],["Labor at machinery",labor,"#333F48"]];
+    $("r_bar").innerHTML=parts.map(p=>exp>0?`<i style="width:${p[1]/exp*100}%;background:${p[2]}" title="${p[0]}"></i>`:"").join("");
+    $("r_leg").innerHTML=parts.map(p=>`<li><em style="background:${p[2]}"></em><span>${p[0]}</span><b>${peso(p[1])}</b><small style="color:var(--muted);width:46px;text-align:right">${exp>0?num(p[1]/exp*100,1):"0"}%</small></li>`).join("");
+    const lt=$("b_land").value;
+    $("b_yieldHint").textContent="Default: "+num(DEF.irrigated)+" kg (irrigated) / "+num(DEF.rainfed)+" kg (rainfed) bawat ektarya. Ito ay "+num(val("b_yield")/KG_PER_KABAN,1)+" kaban bawat ektarya.";
+    const seedHa=val("b_seedkg")*val("b_seedprice");
+    const leaseTxt=lease==="fixed"?"Fixed cash lease":lease==="share"?"Crop share ("+num(sharePct*100,0)+"% of harvest)":"Owned land (no lease)";
+    last={ha,yld,price,harvest,gross,exp,net,roi,be,kaban,parts,leaseTxt,leaseCost,seeds,seedHa,seedTxt:num(val("b_seedkg"),0)+" kg x PHP "+num(val("b_seedprice")),fert,pest,labor,dF,dP,dL,land:$("b_land").value,est:$("b_est").value};
+  }
+  document.addEventListener("input",e=>{if(e.target.closest&&e.target.closest("#budget"))calc()});
+  document.addEventListener("change",e=>{
+    if(e.target.id==="b_land"){$("b_yield").value=DEF[$("b_land").value]}
+    if(e.target.id==="b_est"){$("b_seedkg").value=$("b_est").value==="direct"?70:40}
+    if(e.target.closest&&e.target.closest("#budget"))calc();
+  });
+
+  /* ---------- PDF ---------- */
+  function loadPdfLib(){
+    return new Promise((res,rej)=>{
+      if(window.jspdf) return res();
+      const sc=document.createElement("script");
+      sc.src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js";
+      sc.onload=res;sc.onerror=rej;document.head.appendChild(sc);
+    });
+  }
+  async function makePdf(){
+    calc();
+    const L=last; if(!L) return;
+    await loadPdfLib();
+    const {jsPDF}=window.jspdf, doc=new jsPDF({unit:"mm",format:"a4"});
+    const W=210,M=15,XH=W-M-42,XT=W-M;
+    const money=n=>"PHP "+n.toLocaleString("en-PH",{minimumFractionDigits:0,maximumFractionDigits:0});
+    const now=new Date(),dateTxt=now.toLocaleDateString("en-PH",{year:"numeric",month:"long",day:"numeric"});
+    let y=0;
+    doc.setFillColor(51,63,72);doc.rect(0,0,W,30,"F");
+    doc.setTextColor(255,255,255);doc.setFont("helvetica","bold");doc.setFontSize(16);
+    doc.text("Rice Farming Budget & Profit Estimate",M,13);
+    doc.setFont("helvetica","normal");doc.setFontSize(9.5);
+    doc.text("Ostrom Climate | AWD Farmer Learning     Generated: "+dateTxt,M,21);
+    y=40;
+    const need=h=>{if(y+h>282){doc.addPage();y=18}};
+    const h2=t=>{need(14);doc.setFont("helvetica","bold");doc.setFontSize(11);doc.setTextColor(51,63,72);doc.text(t,M,y);y+=2;doc.setDrawColor(98,181,229);doc.setLineWidth(.6);doc.line(M,y,W-M,y);y+=6};
+    const kv=(k,v)=>{need(6);doc.setFont("helvetica","normal");doc.setFontSize(10);doc.setTextColor(95,107,117);doc.text(k,M,y);doc.setFont("helvetica","bold");doc.setTextColor(31,42,50);doc.text(String(v),XT,y,{align:"right"});y+=5.8};
+    const row=(a,b,c,bold,indent)=>{
+      need(6);doc.setFont("helvetica",bold?"bold":"normal");doc.setFontSize(bold?10:9.5);doc.setTextColor(bold?51:31,bold?63:42,bold?72:50);
+      const lines=doc.splitTextToSize(a,XH-M-14-(indent?4:0));
+      doc.text(lines,M+(indent?4:0),y);
+      if(b)doc.text(b,XH,y,{align:"right"});
+      if(c)doc.text(c,XT,y,{align:"right"});
+      y+=5.6*lines.length;
+    };
+    const colHead=()=>{need(7);doc.setFont("helvetica","bold");doc.setFontSize(8.5);doc.setTextColor(95,107,117);doc.text("PER HECTARE",XH,y,{align:"right"});doc.text("TOTAL ("+num(L.ha,2)+" ha)",XT,y,{align:"right"});y+=5};
+
+    h2("Farm Parameters");
+    kv("Farm size",num(L.ha,2)+" ha");
+    kv("Land type",L.land==="irrigated"?"Irrigated":"Rainfed");
+    kv("Establishment",L.est==="direct"?"Direct seeding":"Transplanting");
+    kv("Expected yield",num(L.yld)+" kg/ha ("+num(L.yld/KG_PER_KABAN,1)+" kaban/ha)");
+    kv("Farmgate price","PHP "+num(L.price,2)+" per kg");
+    y+=3;
+
+    h2("Estimated Result");
+    need(26);
+    const loss=L.net<0;
+    doc.setFillColor(loss?255:232,loss?240:244,loss?240:251);doc.roundedRect(M,y-3,W-2*M,22,3,3,"F");
+    doc.setFont("helvetica","bold");doc.setFontSize(9);doc.setTextColor(95,107,117);doc.text(loss?"ESTIMATED NET LOSS":"ESTIMATED NET PROFIT",M+5,y+2.5);
+    doc.setFontSize(20);doc.setTextColor(loss?200:39,loss?40:50,loss?55:58);doc.text((loss?"- ":"")+money(Math.abs(L.net)),M+5,y+12);
+    doc.setFontSize(10);doc.setTextColor(51,63,72);
+    doc.text("ROI: "+num(L.roi,1)+"%",XT-5,y+3,{align:"right"});
+    doc.text("Break-even yield: "+num(L.be)+" kg",XT-5,y+10,{align:"right"});
+    y+=26;
+    kv("Gross revenue",money(L.gross));
+    kv("Total expenses",money(L.exp));
+    y+=3;
+
+    h2("Expenses");
+    colHead();
+    const ha=L.ha||1;
+    row("A. Land lease - "+L.leaseTxt,L.ha>0?money(L.leaseCost/ha):"",money(L.leaseCost),true);
+    row("B. Farm inputs",null,null,true);
+    row("Seeds ("+L.seedTxt+")",money(L.seedHa),money(L.seeds),false,true);
+    row("Fertilizers",money(L.fert/ha),money(L.fert),true,true);
+    L.dF.forEach(i=>row(i.n,money(i.ha),money(i.ha*L.ha),false,true));
+    row("Pesticides & others",money(L.pest/ha),money(L.pest),true,true);
+    L.dP.forEach(i=>row(i.n,money(i.ha),money(i.ha*L.ha),false,true));
+    row("C. Labor & machinery",money(L.labor/ha),money(L.labor),true);
+    L.dL.forEach(i=>row(i.n,money(i.ha),money(i.ha*L.ha),false,true));
+    y+=1;doc.setDrawColor(200,201,199);doc.line(M,y,W-M,y);y+=5;
+    row("TOTAL EXPENSES",money(L.exp/ha),money(L.exp),true);
+    y+=3;
+
+    h2("Production Metrics & Cost Efficiency");
+    kv("Total harvest",num(L.harvest)+" kg ("+num(L.harvest/1000,2)+" metric tons)");
+    kv("Total kaban (50 kg)",num(L.kaban,1));
+    kv("Cost per hectare",money(L.exp/ha));
+    kv("Cost per kg","PHP "+(L.harvest>0?num(L.exp/L.harvest,2):"0"));
+    kv("Cost per kaban",money(L.harvest>0?L.exp/L.harvest*KG_PER_KABAN:0));
+    y+=3;
+
+    need(30);
+    doc.setFont("helvetica","italic");doc.setFontSize(8.5);doc.setTextColor(95,107,117);
+    const note="Estimates only. Actual results vary with weather, irrigation, soil, input prices and market prices. Fertilizer default prices are approximate, based on FPA weekly retail prices (July 2026); edit them to match your local prices. Crop insurance through PCIC is recommended. Calculator design based on the Alon Kaban Rice Calculator (edelalon.com/kaban).";
+    doc.text(doc.splitTextToSize(note,W-2*M),M,y);
+
+    const n=doc.getNumberOfPages();
+    for(let i=1;i<=n;i++){doc.setPage(i);doc.setFont("helvetica","normal");doc.setFontSize(8);doc.setTextColor(150,160,168);doc.text("Page "+i+" of "+n,W/2,291,{align:"center"})}
+    doc.save("Rice-Budget-"+now.toISOString().slice(0,10)+".pdf");
+  }
+  $("b_pdf").addEventListener("click",async()=>{
+    const b=$("b_pdf"),old=b.textContent;b.disabled=true;b.textContent="Ginagawa ang PDF...";
+    try{await makePdf()}
+    catch(err){
+      console.error("PDF failed:",err);
+      /* fallback: browser print > Save as PDF */
+      document.body.classList.add("bud-printing");
+      window.addEventListener("afterprint",()=>document.body.classList.remove("bud-printing"),{once:true});
+      setTimeout(()=>window.print(),50);
+    }finally{b.disabled=false;b.textContent=old}
+  });
+  $("b_reset").addEventListener("click",()=>{defaults();calc()});
+  $("b_copy").addEventListener("click",async()=>{
+    if(!last)return;
+    const L=last,t=[
+      "RICE FARMING BUDGET (tantiya)",
+      "Sakahan: "+num(L.ha,2)+" ha | Ani: "+num(L.yld)+" kg/ha | Presyo: "+peso(L.price,2)+"/kg",
+      "Gross revenue: "+peso(L.gross),
+      "Total expenses: "+peso(L.exp),
+      ...L.parts.map(p=>" - "+p[0]+": "+peso(p[1])),
+      "Net "+(L.net<0?"loss":"profit")+": "+peso(Math.abs(L.net))+" (ROI "+num(L.roi,1)+"%)",
+      "Break-even ani: "+num(L.be)+" kg"
+    ].join("\n");
+    const b=$("b_copy"),old=b.textContent;
+    try{await navigator.clipboard.writeText(t);b.textContent="Nakopya na!"}
+    catch(_){const ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");b.textContent="Nakopya na!"}catch(__){b.textContent="Hindi makopya"}ta.remove()}
+    setTimeout(()=>b.textContent=old,1800);
+  });
+  defaults();calc();
+})();
+</script>
 </body>
 
 </html>
